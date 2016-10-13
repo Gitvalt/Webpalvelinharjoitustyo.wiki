@@ -2,8 +2,6 @@
 
 Web-ohjelmointi ja palvelinohjelmointi kurssin harjoitustyö. Luodaan kalenterisovellus, jota useat käyttäjät voivat käyttää.
 
-Ominaisuudet
-
 
 <table>
 <tr><td>Web-ohjelmointi seminaari</td><td>30.11.2016</td></tr>
