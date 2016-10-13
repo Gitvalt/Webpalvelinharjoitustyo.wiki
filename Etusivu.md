@@ -12,4 +12,7 @@ Ominaisuudet
 </table>
 
 Ryhmän jäsenet:
-Valtteri Seuranen
+* Valtteri Seuranen, K1967
+* Kasper Syri, K1786
+* Juha-Pekka Tiirikainen, K2049
+
