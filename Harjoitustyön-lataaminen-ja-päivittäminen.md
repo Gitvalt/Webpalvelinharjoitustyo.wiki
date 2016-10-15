@@ -16,3 +16,4 @@
 4. Tiedostojen alla näkyy "Summary" ja "Description" tekstikentät. Kirjoita mitä olet muuttanut tai jotain.<br>
 5. Paina "commit to master" painiketta.<br>
 6. Paina oikesta yläkulmasta "Sync"-painiketta.<br>
+![Example](https://github.com/Gitvalt/Webpalvelinharjoitustyo/blob/master/dokumentaatio/kuvia/CloneAndPush.JPG)
