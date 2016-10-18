@@ -1,0 +1,5 @@
+!Huom. Olen harjoitustyön tekemiseen käyttänyt XAMPP-ympäristöä, joten en tiedä toimiiko ohjelma koulun palvelimella.
+
+
+* Vaiha sql-connect.php:n  Connect funktioon oikea host, database, user, password
+* Vie johonkin kansioon tietokanta/import.sql. Varmista, että connect funktion database on se tietokanta, johon sinä sql tiedoston latasit.
