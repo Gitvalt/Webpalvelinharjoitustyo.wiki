@@ -1,4 +1,5 @@
 !Huom. Olen harjoitustyön tekemiseen käyttänyt XAMPP-ympäristöä, joten en tiedä toimiiko ohjelma koulun palvelimella.
+Voi olla, että joudutte esim. import.sql tiedostoa muuttamaan, jotta sen lataaminen omalle koulun sql tietokantaohjelmaan toimisi.
 
 
 * Vaiha sql-connect.php:n  Connect funktioon oikea host, database, user, password
