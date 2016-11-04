@@ -1,0 +1,37 @@
+<h1>Rest apin toiminta</h1>
+Rest api käyttää 4 kaikista yleisintä http metodia tietojen hallitsemiseksi: <i>GET</i>, <i>POST</i>, <i>PUT</i>, <i>DELETE</i>.
+
+<ul>
+ <li>GET = Hae tietoa</li>
+ <li>POST = Lisää tietoa</li>
+ <li>PUT = muuta olemassa olevaa tietoa</li>
+ <li>DELETE = Poista tietoa</li>
+</ul>
+
+
+Kun selaimella haetaan ..projektiurl/API/<i>kohde</i> ottaa palvelin selaimen urlissa olevan kohteen ja riippuen metodista, jolla kohdetta haetaan tekee api tiedolle jotain. 
+
+Esimerkiksi selaimella hakemalla ../API/users/<i>username</i> tunnistaa palvelin urlista käyttäjän nimen ja koska sivua yritettiin katsoa selaimella yritetään suorittaa GET metodilla käyttäjän hakeminen. 
+
+
+.htaccess tiedosto lukee annetun urlin ja reitittää käyttäjän apin index.php tiedostoon, jonka urliin on lisätty käyttäjän nimi.
+
+.../Webpalvelinharjoitustyo/API/users/username
+
+-->
+
+.../Webpalvelinharjoitustyo/API/index.php?type=user&index=username
+
+Tällöin index.php tunnistaa GET metodilla lähetetyn tiedon ja suorittaa haun mysql-tietokannasta.
+Tämän jälkeen index tulostaa json tyyppisellä muodolla vastauksen.<br>
+(200 | 400 | 404, <i>viesti</i>, <i>data</i>)<br>
+<ul>
+ <li>200 = onnistui</li>
+ <li>404 = virhe</li>
+ <li>400 = tietoa ei löydy</li>
+</ul>
+
+Jos lähettäisimme tietoa POST -metodilla samaan osoitteeseen, niin ohjelma tunnistaisi sen komentona "lisää käyttäjä".
+"PUT" -metodilla lähetetyt tiedot olisivat "muuta käyttäjän tietoja" ja "DELETE" olisi "poista käyttäjä".
+
+ 
