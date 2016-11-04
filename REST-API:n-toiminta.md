@@ -34,4 +34,5 @@ Tämän jälkeen index tulostaa json tyyppisellä muodolla vastauksen.<br>
 Jos lähettäisimme tietoa POST -metodilla samaan osoitteeseen, niin ohjelma tunnistaisi sen komentona "lisää käyttäjä".
 "PUT" -metodilla lähetetyt tiedot olisivat "muuta käyttäjän tietoja" ja "DELETE" olisi "poista käyttäjä".
 
- 
+Esimerkki GET-komennolla saadusta vastauksesta:
+ <img src="https://github.com/Gitvalt/Webpalvelinharjoitustyo/blob/master/dokumentaatio/kuvia/api-kaytto-2.PNG" alt="esimerkki"/>
