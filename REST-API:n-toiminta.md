@@ -5,7 +5,7 @@
 <tr><td>Siirtyvä data</td><td>Tiedon siirtosuunta</td><td>REST API</td></tr>
 <tr><td>POST, ./API/login/{username}, data:{password}</td><td>-- ></td><td>Palvelin</td></tr>
 <tr><td>200, "Token created", data:{token}</td> <td> < -- </td><td>Palvelin</td></tr>
-<tr><td>{GET | POST | PUT | DELETE }, {url}, data:{data}</td><td>-- ></td><td>Palvelin</td></tr>
+<tr><td>{GET | POST | PUT | DELETE }, {url} + apikey={apikey}, data:{data}</td><td>-- ></td><td>Palvelin</td></tr>
 
 </table>
 
