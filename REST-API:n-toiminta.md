@@ -1,3 +1,7 @@
+<b>Sinun on laitettava kaikkiin paitsi login komentoon palvelimelta haettu API-key.</b>
+
+
+
 <h1>Rest apin toiminta</h1>
 Rest api käyttää 4 kaikista yleisintä http metodia tietojen hallitsemiseksi: <i>GET</i>, <i>POST</i>, <i>PUT</i>, <i>DELETE</i>.
 
