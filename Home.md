@@ -4,6 +4,7 @@ Web-ohjelmointi ja palvelinohjelmointi kurssin harjoitustyö. Luodaan kalenteris
 
 <h2>API:n käyttäminen lopetetaan koulun palvelimen takia</h2>.
 Katso päivitetty apin käyttön ohjeistukseen tarkoittetuja sivuja.
+<a href="https://github.com/Gitvalt/Webpalvelinharjoitustyo/wiki/REST-API:n-toiminta">REST API -ohjeistus</a>
 
 
 <table>
