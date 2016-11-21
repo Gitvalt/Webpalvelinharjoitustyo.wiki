@@ -1,3 +1,15 @@
+<h1>HUOM!. Koulun palvelin ei tue mod_review moduulia, jota apin käytämiseen tarvittaisiin. Käyttäkää php-connect.php sisällä olevia koodeja sivuston luomiseksi.</h1>
+
+Cookie["user"] tulee sisältämään käyttäjän username.
+
+Apia voidaan demonstroida luommalla php-sivu joka palauttaa vain tiettyjä arvoja ja näitä arvoja haettaisiin ajaxilla.
+esim. user-events.php voisi palauttaa käyttäjän tapahtumat.
+
+Tapahtumat voitaisiin hakea ajaxilla: ajax -> user-events.php -> palauttaa tapahtumat responsen sisällä.
+
+<hr>
+
+
 <b>Sinun on laitettava kaikkiin paitsi login komentoon palvelimelta haettu API-key.</b>
 <img src="https://github.com/Gitvalt/Webpalvelinharjoitustyo/blob/master/dokumentaatio/kuvia/api-kaytto-3.PNG" alt="esimerkki2"/>
 
