@@ -2,7 +2,7 @@
 
 Web-ohjelmointi ja palvelinohjelmointi kurssin harjoitustyö. Luodaan kalenterisovellus, jota useat käyttäjät voivat käyttää.
 
-<h2>API:n käyttäminen lopetetaan koulun palvelimen takia</h2>.
+<h2>API:n käyttäminen lopetetaan koulun palvelimen takia</h2>
 Katso päivitetty apin käyttön ohjeistukseen tarkoittetuja sivuja.
 <a href="https://github.com/Gitvalt/Webpalvelinharjoitustyo/wiki/REST-API:n-toiminta">REST API -ohjeistus</a>
 
